@@ -21,6 +21,13 @@
    bundle install
    yarn install
    ```
+1. Install postgres
+   ```
+   brew install postgres
+   brew services start postgres
+   psql postgres
+      create role approvals with createdb login pass
+   ```
 1. Run foreman
    ```
    bundle exec foreman start
