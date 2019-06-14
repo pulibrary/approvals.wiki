@@ -1,5 +1,5 @@
 # Decorators 
-Decorators are read only classes to combine data for display.  In approvals we are creating decorators as Plain Old Ruby Objects (PORO) that get the class they are decorating on initialization along with any addition data items they might need like the current environment.  The decorators are connected to the views in the controllers by instantiating them and passing them back instead of the object they are decorating.  The decorator is expected to delegate methods to the object, to allow for normal function.
+Decorators are read only classes to combine data for display.  In Approvals we are creating decorators as Plain Old Ruby Objects (POROs) that get the class they are decorating on initialization along with any addition data items they might need like the current environment.  The decorators are connected to the views in the controllers by instantiating them and passing them back instead of the object they are decorating.  The decorator is expected to delegate methods to the object, to allow for normal function.
 
 ## Simplified decorator example
 ```
