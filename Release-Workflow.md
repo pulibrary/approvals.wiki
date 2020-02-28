@@ -41,6 +41,7 @@
      git check out develop
      git pull origin develop
      git checkout -b release-x.y.z
+     git push --set-upstream origin release-x.y.z
      ```
   1. Deploy and test on staging
      ```
